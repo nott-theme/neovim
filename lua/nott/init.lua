@@ -2,6 +2,9 @@ local palette = require("nott.palette")
 
 local M = {}
 
+-- The colour scheme each variant loads as.
+M.names = { nott = "nott-night", rokkr = "nott-twilight", dagr = "nott-day" }
+
 M.defaults = {
   transparent = false,
   italic_comments = true,
@@ -52,7 +55,7 @@ function M.load(variant, name)
 
   vim.o.termguicolors = true
   vim.o.background = target == "dagr" and "light" or "dark"
-  vim.g.colors_name = name or (target == "dagr" and "nott-day" or "nott-night")
+  vim.g.colors_name = name or M.names[target]
 
   local colors = palette.get(target)
   apply_groups(colors, M.config)

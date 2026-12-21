@@ -1,6 +1,6 @@
 # NOTT for Neovim
 
-Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Neovim.
+Nótt, Rökkr and Dagr, the dark, graphite and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Neovim.
 
 <!-- screenshot -->
 
@@ -24,10 +24,11 @@ With [lazy.nvim](https://github.com/folke/lazy.nvim):
 }
 ```
 
-Three colour schemes are included:
+Four colour schemes are included:
 
 - `nott` follows `vim.o.background` (dark loads NOTT Nótt, light loads NOTT Dagr).
 - `nott-night` always loads NOTT Nótt.
+- `nott-twilight` always loads NOTT Rökkr.
 - `nott-day` always loads NOTT Dagr.
 
 Options passed to `require("nott").setup(opts)`:

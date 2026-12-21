@@ -43,6 +43,46 @@ M.variants = {
       "#FFFFFF",
     },
   },
+  rokkr = {
+    night = "#181818",
+    base = "#242424",
+    raised = "#2A2A2A",
+    line = "#363636",
+    selection = "#423C5D",
+    muted = "#747474",
+    comment = "#8F9CAE",
+    fg2 = "#C2C2C2",
+    fg = "#EEEEEE",
+    rose = "#FD86A6",
+    red = "#FD7D55",
+    orange = "#FDA66F",
+    yellow = "#F6D768",
+    emerald = "#71E5AC",
+    cyan = "#61EDED",
+    blue = "#99C1FD",
+    violet = "#9E95FC",
+    success = "#7DD3A8",
+    warning = "#F0C36A",
+    danger = "#FF8A8A",
+    ansi = {
+      "#363636",
+      "#FD7D55",
+      "#71E5AC",
+      "#F6D768",
+      "#99C1FD",
+      "#FD86A6",
+      "#61EDED",
+      "#EEEEEE",
+      "#8F9CAE",
+      "#FD9C7E",
+      "#7DF9BC",
+      "#FEEBA7",
+      "#B6D3FE",
+      "#FDA5BA",
+      "#7DFEFE",
+      "#FFFFFF",
+    },
+  },
   dagr = {
     night = "#F3F3F6",
     base = "#FFFFFF",
@@ -86,7 +126,7 @@ M.variants = {
 }
 
 function M.get(variant)
-  local key = variant == "dagr" and "dagr" or "nott"
+  local key = M.variants[variant] and variant or "nott"
   local colors = vim.deepcopy(M.variants[key])
   colors.core = M.core
   return colors

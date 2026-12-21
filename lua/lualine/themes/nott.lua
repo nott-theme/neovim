@@ -1,6 +1,8 @@
 local palette = require("nott.palette")
 
-local variant = vim.o.background == "light" and "dagr" or "nott"
+-- The variant of the loaded colour scheme; `nott` follows the background.
+local loaded = { ["nott-night"] = "nott", ["nott-twilight"] = "rokkr", ["nott-day"] = "dagr" }
+local variant = loaded[vim.g.colors_name] or (vim.o.background == "light" and "dagr" or "nott")
 local c = palette.get(variant)
 
 return {
