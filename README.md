@@ -2,7 +2,13 @@
 
 Nótt, Rökkr and Dagr, the dark, graphite and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Neovim.
 
-<!-- screenshot -->
+<!-- screenshots -->
+<p><img src="images/nott.png" alt="NOTT Nótt in Neovim"></p>
+
+<p><img src="images/rokkr.png" alt="NOTT Rökkr in Neovim"></p>
+
+<p><img src="images/dagr.png" alt="NOTT Dagr in Neovim"></p>
+<!-- /screenshots -->
 
 ## Install
 
